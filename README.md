@@ -1,22 +1,22 @@
 <h1 align="center"> 校园失物招领网站 | lijinghai </h1>
 
 <p align="center">
-    <a href="https://github.com/lijinghai/WarmSearch">
-		<img src="https://img.shields.io/github/issues/lijinghai/WarmSearch"
+ 	<a href="https://github.com/lijinghailjh/WarmSearch">
+		<img src="https://img.shields.io/github/issues/lijinghailjh/WarmSearch"
 			 alt="Version">
 	</a>
-    <a href="https://github.com/lijinghai/WarmSearch">
-		<img src="https://img.shields.io/github/forks/lijinghai/WarmSearch"
+ 	<a href="https://github.com/lijinghailjh/WarmSearch">
+		<img src="https://img.shields.io/github/forks/lijinghailjh/WarmSearch"
 			 alt="Status">
 	</a>
-    <a href="https://github.com/lijinghai/WarmSearch">
-		<img src="https://img.shields.io/github/stars/lijinghai/WarmSearch"
+    <a href="https://github.com/lijinghailjh/WarmSearch">
+		<img src="https://img.shields.io/github/stars/lijinghailjh/WarmSearch"
 			 alt="Status">
 	</a>
 </p>
 
 <p align="center">
-     <a href="https://github.com/lijinghai/WarmSearch">
+     <a href="https://github.com/lijinghailjh/WarmSearch">
 		<img src="https://img.shields.io/badge/lijinghai-%E6%B5%B7-blue"
 			 alt="Status">
 	</a>
@@ -42,14 +42,13 @@
 
 项目采用前后端分离开发模式，PC端使用:Vue + Element-ui, 小程序使用Uni-app开发，后端数据API采用Java、Spring-Boot开发.
 
-| 平台组成 | 源码仓库 |
-| --- | --- |
-| PC 网页端 | [WarmSearch-PC](https://github.com/lijinghai/WarmSearch-PC) |
-| 微信小程序 | [WarmSearch-uniapp](https://github.com/lijinghai/WarmSearch-uniapp) |
-| Spring Boot 后端 | [WarmSearch](https://github.com/lijinghai/WarmSearch) |
-| Web 后台管理端 | [WarmSearch-Web](https://github.com/lijinghai/WarmSearch-Web) |
+PC端Code地址：https://github.com/lijinghailjh/WarmSearch-PC
 
-2026-11-28 核对了上表的公开源码入口，以及文末的作者主页和个人网站。
+小程序端code地址：https://github.com/lijinghailjh/WarmSearch-uniapp
+
+后端code地址：https://github.com/lijinghailjh/WarmSearch
+
+web管理端code地址: https://github.com/lijinghailjh/WarmSearch-Web
 
 ### 体验地址
 
@@ -65,7 +64,7 @@
 
 ##### 这是我的邮箱lijinghailjh@163.com,欢迎大家来指正
 
-##### 最新代码将在[GitHub](https://github.com/lijinghai)上持续更新
+##### 最新代码将在[GitHub](https://github.com/lijinghailjh)上持续更新
 
 ##### 在读大二学生（2021年5月8日）
 
@@ -76,9 +75,9 @@
 ## 说明
 
 > 本项目采用前后端分离技术 Springboot + vue + uniapp + Mysql
->>1.本项目包括后台管理系统[WarmSearch-Web](https://github.com/lijinghai/WarmSearch-Web)
->>2.前台系统[WarmSearch-PC](https://github.com/lijinghai/WarmSearch-PC)
->>3.微信小程序部分[WarmSearch-uniapp](https://github.com/lijinghai/WarmSearch-uniapp)
+>>1.本项目包括后台管理系统[WarmSearch-Web](https://github.com/lijinghailjh/WarmSearch-Web)
+>>2.前台系统[WarmSearch-PC](https://github.com/lijinghailjh/WarmSearch-PC)
+>>3.微信小程序部分[WarmSearch-uniapp](https://github.com/lijinghailjh/WarmSearch-uniapp)
 
 > #### 如果您觉得这项目还不错，可以在右上角`Star`支持一下，万分感谢！！！
 
@@ -197,9 +196,9 @@
 >
 >
 >
-> ### 欢迎访问我的[个人网站](https://lijinghai.github.io/)查看其他项目和近况。
+> ### 如果你能看到这里说明你肯定对我的项目感兴趣，那么请访问我的博客吧，里面会更新更详细的关于我这个项目的信息 [博客](https://lijinghailjh.github.io/)
 >
-> ### 或者你也可以通过我的[Github](https://github.com/lijinghai) 首页的邮箱来联系我 lijinghailjh@163.com
+> ### 或者你也可以通过我的[Github](https://github.com/lijinghailjh) 首页的邮箱来联系我 lijinghailjh@163.com
 >
 >
 >
